@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+    
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>☕ Café Origen | Café de Especialidad Colombiano</title>
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    
+    <header>
+        <div class="container">
+            
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Café Origen" class="logo-img">
+                <span class="logo-text">Café Origen</span>
+            </a>
+           
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="products.html">Productos</a>
+                <a href="about.html">Saber más</a> 
+                <a href="cart.html">Carrito (<span id="cartCount">0</span>)</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section class="hero">
+        <h2>Café de calidad, directo a tu casa</h2>
+        <p>Seleccionamos los mejores granos para ofrecerte una experiencia única en cada taza.</p>
+        
+        <a href="products.html" class="btn">Ver Productos</a>
+    </section>
+
+    
+    <section class="section">
+        <div class="container">
+            <h3>Nuestros Cafés</h3>
+            <div class="products-grid">
+
+                
+                <div class="product-card" data-id="1" data-name="Café Colombia" data-origin="Huila, Colombia"
+                    data-desc="Suave y aromático, perfecto para empezar el día. Notas de chocolate y caramelo."
+                    data-price="28900"
+                    data-img="https://apasionadosporelcafe.com/wp-content/uploads/2021/11/shutterstock_559059673-1.jpg"
+                    onclick="openProductModal(this)">
+
+                    <img src="https://apasionadosporelcafe.com/wp-content/uploads/2021/11/shutterstock_559059673-1.jpg"
+                        alt="Café Colombia">
+                    <h4>Café Colombia</h4>
+                    <p>Suave y aromático, perfecto para empezar el día.</p>
+                    <p class="price">$28.900</p>
+
+                    <div class="product-buttons">
+                        <button class="btn-details" type="button">Ver detalles</button>
+                        <button class="btn-add" data-id="1" data-name="Café Colombia" data-price="28900">
+                            Añadir al carrito
+                        </button>
+                    </div>
+                </div>
+
+              
+                <div class="product-card" data-id="2" data-name="Café Etiopía" data-origin="Yirgacheffe"
+                    data-desc="Notas florales y cítricas para los amantes del café especial. Acidez brillante."
+                    data-price="32500" data-img="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=300"
+                    onclick="openProductModal(this)">
+
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=300" alt="Café Etiopía">
+                    <h4>Café Etiopía</h4>
+                    <p>Notas florales y cítricas para los amantes del café especial.</p>
+                    <p class="price">$32.500</p>
+
+                    <div class="product-buttons">
+                        <button class="btn-details" type="button">Ver detalles</button>
+                        <button class="btn-add" data-id="2" data-name="Café Etiopía" data-price="32500">
+                            Añadir al carrito
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div class="product-card" data-id="3" data-name="Café Brasil" data-origin="Santos"
+                    data-desc="Cuerpo intenso, ideal para espresso y café con leche. Notas a nuez y cacao."
+                    data-price="26900" data-img="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=300"
+                    onclick="openProductModal(this)">
+
+                    <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=300" alt="Café Brasil">
+                    <h4>Café Brasil</h4>
+                    <p>Cuerpo intenso, ideal para espresso y café con leche.</p>
+                    <p class="price">$26.900</p>
+
+                    <div class="product-buttons">
+                        <button class="btn-details" type="button">Ver detalles</button>
+                        <button class="btn-add" data-id="3" data-name="Café Brasil" data-price="26900">
+                            Añadir al carrito
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="section info-section">
+        <div class="container">
+            <h3>¿Por qué elegirnos?</h3>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Granos 100% colombianos y de origen único</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Trabajamos directamente con caficultores de regiones como Huila, Nariño y Antioquia,
+                            garantizando trazabilidad y calidad en cada grano.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Tostado artesanal en pequeños lotes</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tostamos semanalmente en cantidades pequeñas para asegurar que recibas el café en su punto
+                            óptimo de frescura.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Envíos a todo el país</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Realizamos envíos a todas las ciudades de Colombia. Envío gratis en compras superiores a
+                            $80.000.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Atención personalizada</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nuestro equipo está disponible para asesorarte sobre el mejor café según tus preferencias de
+                            preparación.</p>
+                    </div>
+                </div>
+            </div>
+
+          
+            <div class="text-center" style="margin-top: 30px;">
+                <a href="about.html" class="btn btn-secondary">
+                    Saber más sobre nosotros <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+   
+    <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()" aria-label="Cerrar">&times;</button>
+            <img id="modalImg" src="" alt="Producto" class="modal-img">
+            <h3 id="modalName">Nombre del producto</h3>
+            <p><strong>Origen:</strong> <span id="modalOrigin"></span></p>
+            <p id="modalDesc">Descripción completa del producto...</p>
+            <p class="modal-price" id="modalPrice">$0</p>
+            <button id="modalAddBtn" class="btn-add">Añadir al carrito</button>
+        </div>
+    </div>
+   
+
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Café Origen. Todos los derechos reservados.</p>
+            <p><small>Proyecto académico - Ingeniería Industrial</small></p>
+        </div>
+    </footer>
+
+    
+    <div id="toast" class="toast">Producto añadido al carrito</div>
+
+    
+    <script src="js/script.js"></script>
+</body>
+
+</html>

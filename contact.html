@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☕ Café Origen | Contacto</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <!-- MENÚ (igual en todas las páginas) -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Café Origen" class="logo-img">
+                <span class="logo-text">Café Origen</span>
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="products.html">Productos</a>
+                <a href="about.html">Saber más</a>
+                <a href="cart.html">Carrito (<span id="cartCount">0</span>)</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- TÍTULO DE LA PÁGINA -->
+    <section class="page-header">
+        <h2>Contáctanos</h2>
+        <p>¿Tienes preguntas? Escríbenos y te responderemos pronto.</p>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-wrapper">
+                
+                <!-- FORMULARIO DE CONTACTO -->
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Asunto *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecciona un asunto...</option>
+                            <option value="pedido">Consulta sobre pedido</option>
+                            <option value="producto">Información de productos</option>
+                            <option value="mayorista">Interés mayorista</option>
+                            <option value="colaboracion">Propuesta de colaboración</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Cuéntanos cómo podemos ayudarte..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        Enviar Mensaje <i class="fas fa-paper-plane"></i>
+                    </button>
+                    
+                    <p class="form-note"><small>* Campos obligatorios. Respondemos en menos de 24 horas.</small></p>
+                </form>
+
+                <!-- INFORMACIÓN DE CONTACTO (a la derecha) -->
+                <div class="contact-info">
+                    <h3>Información</h3>
+                    <p><strong>Dirección:</strong><br>Bogotá, Colombia</p>
+                    <p><strong>Email:</strong><br>hola@cafeorigen.co</p>
+                    <p><strong>WhatsApp:</strong><br>+57 300 123 4567</p>
+                    <p><strong>Horario:</strong><br>Lun-Vie: 9am - 6pm</p>
+                    
+                </div>
+
+            </div>
+
+            <!-- MENSAJE DE ÉXITO (oculto por defecto) -->
+            <div id="formSuccess" style="display:none; text-align:center; padding:20px; background:#d4edda; border-radius:8px; margin-top:20px;">
+                <p style="font-size: 1.2rem; margin-bottom: 10px;">✅ ¡Mensaje enviado!</p>
+                <p>Hemos recibido tu consulta y te responderemos a la brevedad.</p>
+                <p style="margin-top: 15px; font-size: 0.9rem; color: #666;">
+                    <small>En un entorno real, este mensaje se habría enviado a: <strong>hola@cafeorigen.co</strong></small>
+                </p>
+                <button type="button" class="btn btn-secondary" onclick="resetForm()" style="margin-top: 15px;">
+                    Enviar otro mensaje
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER (igual en todas las páginas) -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Café Origen. Todos los derechos reservados.</p>
+            <p><small>Proyecto académico - Ingeniería Industrial</small></p>
+        </div>
+    </footer>
+
+    <!-- Conectamos el JavaScript -->
+    <script src="js/script.js"></script>
+    <!-- Este código hace que el formulario funcione y simule el envío de correo -->
+    <script>
+        document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+            e.preventDefault(); // Esto evita que la página se recargue
+            
+            // ===== SIMULACIÓN DE ENVÍO DE CORREO =====
+            // En un sitio real, aquí se enviarían los datos a un servidor
+            // Para este proyecto académico, solo mostramos una confirmación
+            
+            // Obtenemos los datos del formulario (por si queremos mostrarlos)
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                subject: document.getElementById('subject').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Mostramos en consola los datos (útil para depurar)
+            console.log('📧 Datos del formulario (simulación):', formData);
+            console.log('📬 En un sitio real, esto se enviaría a: hola@cafeorigen.co');
+            
+            // Ocultamos el formulario y mostramos el mensaje de éxito
+            this.style.display = 'none';
+            document.getElementById('formSuccess').style.display = 'block';
+            
+            // Opcional: Resetear el formulario después de 5 segundos
+            // setTimeout(() => { resetForm(); }, 5000);
+        });
+        
+        // Función para resetear el formulario y volver a mostrarlo
+        function resetForm() {
+            document.getElementById('contactForm').reset(); // Limpia los campos
+            document.getElementById('contactForm').style.display = 'block'; // Muestra el formulario
+            document.getElementById('formSuccess').style.display = 'none'; // Oculta el mensaje de éxito
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☕ Café Origen | Carrito de Compras</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Café Origen" class="logo-img">
+                <span class="logo-text">Café Origen</span>
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="products.html">Productos</a>
+                <a href="about.html">Saber más</a>
+                <a href="cart.html">Carrito (<span id="cartCount">0</span>)</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section class="page-header">
+        <h2>Tu Carrito de Compras</h2>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="cart-container">
+                
+                
+                <div id="cartItems" class="cart-items">
+                   
+                </div>
+
+                
+                <div class="cart-summary">
+                    <h3>Resumen</h3>
+                    <p>Subtotal: <strong id="subtotal">$0</strong></p>
+                    <p>Envío: <strong id="shipping">$8.900</strong></p>
+                    <p class="total">Total: <strong id="total">$0</strong></p>
+                    <button id="checkoutBtn" class="btn" disabled>Proceder al Pago</button>
+                    <p id="emptyCartMsg" style="display:none; color:#666;">Tu carrito está vacío.</p>
+                </div>
+
+            </div>
+            
+            
+            <div class="cart-help">
+                <h4>📋 ¿Cómo usar el carrito?</h4>
+                <ul>
+                    <li><strong>+</strong> y <strong>−</strong>: Aumenta o disminuye la cantidad de un producto.</li>
+                    <li><strong>🗑️</strong>: Elimina un producto del carrito.</li>
+                    <li><strong>Subtotal</strong>: Suma de los productos sin envío.</li>
+                    <li><strong>Envío</strong>: $8.900 COP (¡Gratis si compras más de $80.000!).</li>
+                    <li><strong>Total</strong>: Lo que pagarás al finalizar.</li>
+                </ul>
+            </div>
+            
+            <p style="text-align:center; margin-top:20px;">
+                <a href="products.html">← Seguir comprando</a>
+            </p>
+        </div>
+    </section>
+
+  
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Café Origen. Todos los derechos reservados.</p>
+            <p><small>Proyecto académico - Ingeniería Industrial</small></p>
+        </div>
+    </footer>
+
+    
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', loadCartPage);
+    </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☕ Café Origen | Saber Más</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Café Origen" class="logo-img">
+                <span class="logo-text">Café Origen</span>
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="products.html">Productos</a>
+                <a href="about.html">Saber más</a>
+                <a href="cart.html">Carrito (<span id="cartCount">0</span>)</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section class="page-header">
+        <h2>Sobre Café Origen</h2>
+        <p>Conoce nuestra historia, valores y compromiso con la calidad</p>
+    </section>
+
+    
+    <section class="section">
+        <div class="container">
+            
+            
+            <div class="about-block">
+                <h3>Nuestra Historia</h3>
+                <p>Café Origen nació en 2026 con un sueño simple: conectar a los amantes del café con los mejores granos de Colombia, sin intermediarios innecesarios.</p>
+                <p>Trabajamos directamente con pequeñas fincas cafeteras en regiones como Huila, Nariño, Antioquia y Cauca, asegurando que los caficultores reciban un pago justo y que tú recibas café fresco y de alta calidad.</p>
+                <p>Cada lote que tostamos es seleccionado a mano, probado por nuestro equipo y empacado al vacío para preservar sus aromas y sabores hasta que llegue a tu casa.</p>
+            </div>
+
+          
+            <div class="about-block">
+                <h3>Nuestros Valores</h3>
+                <ul class="about-list">
+                    <li><strong>Calidad sobre cantidad:</strong> Preferimos tostado en pequeños lotes para garantizar frescura.</li>
+                    <li><strong>Comercio justo:</strong> Pagamos precios dignos a los caficultores que confían en nosotros.</li>
+                    <li><strong>Sostenibilidad:</strong> Usamos empaques compostables y minimizamos residuos en todo nuestro proceso.</li>
+                    <li><strong>Transparencia:</strong> Te contamos el origen exacto de cada café que compras.</li>
+                    <li><strong>Pasión:</strong> Amamos el café y queremos que tú también lo disfrutes al máximo.</li>
+                </ul>
+            </div>
+
+           
+            <div class="about-block">
+                <h3>¿Por qué elegirnos?</h3>
+                
+                <div class="reason-card">
+                    <h4>🇨🇴 Granos 100% colombianos y de origen único</h4>
+                    <p>No mezclamos cafés de diferentes regiones sin razón. Cada uno de nuestros productos proviene de una finca específica, lo que te permite explorar los distintos perfiles de sabor que Colombia tiene para ofrecer. Conocemos personalmente a los caficultores y visitamos las fincas para asegurar prácticas sostenibles.</p>
+                </div>
+
+                <div class="reason-card">
+                    <h4>Tostado artesanal en pequeños lotes</h4>
+                    <p>Nuestro proceso de tostado es manual y cuidadoso. Tostamos máximo 5kg por lote para tener control total sobre el desarrollo del sabor. Cada café tiene un perfil de tostado personalizado: algunos más claros para resaltar acidez y flores, otros más oscuros para cuerpo y chocolate. Tostamos bajo demanda para que recibas tu café dentro de los 7 días posteriores al tostado.</p>
+                </div>
+
+                <div class="reason-card">
+                    <h4>Envíos a todo el país</h4>
+                    <p>Hacemos envíos a todas las ciudades de Colombia mediante alianzas con transportadoras confiables. El envío es gratis en compras superiores a $80.000 COP. Empacamos cada pedido con cuidado para que llegue en perfectas condiciones. Puedes rastrear tu pedido en todo momento desde tu cuenta o con el número de guía.</p>
+                </div>
+
+                <div class="reason-card">
+                    <h4>Atención personalizada</h4>
+                    <p>Somos un equipo pequeño y cercano. Si tienes dudas sobre qué café elegir, cómo prepararlo o cualquier otra cosa, escríbenos y te responderemos personalmente. También ofrecemos asesoría para cafeterías o negocios que quieran trabajar con nosotros.</p>
+                </div>
+            </div>
+
+           
+            <div class="about-block">
+                <h3>Nuestro Proceso de Tostado</h3>
+                <ol class="about-steps">
+                    <li><strong>Selección:</strong> Elegimos solo granos de alta calidad (puntuación 80+ en escala SCA).</li>
+                    <li><strong>Prueba de taza:</strong> Probamos cada lote para definir el perfil de tostado ideal.</li>
+                    <li><strong>Tostado:</strong> Tostamos en máquina de tambor, controlando temperatura y tiempo manualmente.</li>
+                    <li><strong>Enfriamiento:</strong> Enfriamos rápidamente para detener el proceso en el punto exacto.</li>
+                    <li><strong>Empaque:</strong> Empacamos al vacío con válvula unidireccional para preservar frescura.</li>
+                    <li><strong>Envío:</strong> Despachamos dentro de 24 horas para que recibas café fresco.</li>
+                </ol>
+            </div>
+
+            
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="products.html" class="btn btn-primary" style="margin-right: 15px;">
+                    Ver Nuestros Cafés
+                </a>
+                <a href="contact.html" class="btn btn-outline">
+                    Contáctanos
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()" aria-label="Cerrar">&times;</button>
+            <img id="modalImg" src="" alt="Producto" class="modal-img">
+            <h3 id="modalName">Nombre del producto</h3>
+            <p><strong>Origen:</strong> <span id="modalOrigin"></span></p>
+            <p id="modalDesc">Descripción completa del producto...</p>
+            <p class="modal-price" id="modalPrice">$0</p>
+            <button id="modalAddBtn" class="btn-add">Añadir al carrito</button>
+        </div>
+    </div>
+
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Café Origen. Todos los derechos reservados.</p>
+            <p><small>Proyecto académico - Ingeniería Industrial</small></p>
+        </div>
+    </footer>
+
+  
+    <div id="toast" class="toast">Producto añadido al carrito</div>
+
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

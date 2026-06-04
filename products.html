@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Café Origen</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Café Origen" class="logo-img">
+                <span class="logo-text">Café Origen</span>
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="products.html">Productos</a>
+                <a href="cart.html">Carrito (<span id="cartCount">0</span>)</a>
+                <a href="contact.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section class="page-header products-header">
+        <h2>Nuestros Productos</h2>
+        <p>Explora nuestra selección de cafés de especialidad</p>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            
+            
+            <div class="filters">
+                <label>Ordenar por: </label>
+              
+                <select id="sortFilter">
+                    <option value="default">Recomendados</option>
+                    <option value="price-low">Precio: Menor a Mayor</option>
+                    <option value="price-high">Precio: Mayor a Menor</option>
+                </select>
+            </div>
+
+          
+            <div class="products-grid" id="productsGrid">
+               
+            </div>
+
+        </div>
+    </section>
+
+    
+    <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()" aria-label="Cerrar">&times;</button>
+            <img id="modalImg" src="" alt="Producto" class="modal-img">
+            <h3 id="modalName">Nombre del producto</h3>
+            <p><strong>Origen:</strong> <span id="modalOrigin"></span></p>
+            <p id="modalDesc">Descripción completa del producto...</p>
+            <p class="modal-price" id="modalPrice">$0</p>
+            <button id="modalAddBtn" class="btn-add">Añadir al carrito</button>
+        </div>
+    </div>
+   
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Café Origen. Todos los derechos reservados.</p>
+            <p><small>Proyecto académico - Ingeniería Industrial</small></p>
+        </div>
+    </footer>
+
+    
+    <div id="toast" class="toast">Producto añadido al carrito</div>
+
+    
+    <script src="js/script.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', loadProductsPage);
+    </script>
+</body>
+</html>
